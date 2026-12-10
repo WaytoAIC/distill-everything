@@ -76,7 +76,6 @@ if [[ -e "$DEST" || -L "$DEST" ]]; then
   echo "· 旧版本已挪到 ${OLD} (没有删除，装坏了可以捞回来)"
 fi
 cp -R "$SRC" "$DEST"
-[[ -f "$REPO/banner.png" ]] && cp -f "$REPO/banner.png" "$DEST/"
 
 # 放回用户那份；没有就从模板起一份
 if [[ -n "$KEEP" ]]; then
